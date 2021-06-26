@@ -1,1 +1,1 @@
-Membuat tampilan login dan dashboard.
+Membuat CRUD pada data lokal angular.
