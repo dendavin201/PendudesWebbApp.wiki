@@ -1,1 +1,1 @@
-Membuat tampilan login dan dashboard
+Progress Pekan ke 2
