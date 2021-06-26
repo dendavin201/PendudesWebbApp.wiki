@@ -1,1 +1,0 @@
-Membuat CRUD pada data lokal angular.
