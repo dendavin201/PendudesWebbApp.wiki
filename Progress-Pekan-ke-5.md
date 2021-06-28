@@ -1,1 +1,1 @@
-Membuat Otentikasi Pada Menu/Bagian Register, Login, dan Logout.
+Finishing Design Web Aplikasi.
